@@ -1,0 +1,2015 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "c1000001-0001-0001-0001-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "District Admin — Confirmation Status"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "c1000001-1001-0001-0001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cool Spring Elementary — K",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "K",
+              "@csCnt": 18,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Cool Spring",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-1001-0001-0001-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cool Spring Elementary — 1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "1",
+              "@csCnt": 22,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Cool Spring",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-1001-0001-0001-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cool Spring Elementary — 2",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "2",
+              "@csCnt": 24,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Cool Spring",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-1001-0001-0001-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cool Spring Elementary — 3",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "3",
+              "@csCnt": 19,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Cool Spring",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-1001-0001-0001-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cool Spring Elementary — 4",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "4",
+              "@csCnt": 16,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Cool Spring",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-1001-0001-0001-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cool Spring Elementary — 5",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "5",
+              "@csCnt": 13,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Cool Spring",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-2001-0001-0001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Walnut Hill Elementary — K",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "K",
+              "@csCnt": 20,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Walnut Hill",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-2001-0001-0001-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Walnut Hill Elementary — 1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "1",
+              "@csCnt": 19,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Walnut Hill",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-2001-0001-0001-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Walnut Hill Elementary — 2",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "2",
+              "@csCnt": 21,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Walnut Hill",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-2001-0001-0001-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Walnut Hill Elementary — 3",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "3",
+              "@csCnt": 17,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Walnut Hill",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-2001-0001-0001-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Walnut Hill Elementary — 4",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "4",
+              "@csCnt": 14,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Walnut Hill",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-2001-0001-0001-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Walnut Hill Elementary — 5",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "5",
+              "@csCnt": 12,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Walnut Hill",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-3001-0001-0001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lakemont Elementary — K",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "K",
+              "@csCnt": 16,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Lakemont",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-3001-0001-0001-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lakemont Elementary — 1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "1",
+              "@csCnt": 18,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Lakemont",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-3001-0001-0001-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lakemont Elementary — 2",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "2",
+              "@csCnt": 19,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Lakemont",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-3001-0001-0001-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lakemont Elementary — 3",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "3",
+              "@csCnt": 14,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Lakemont",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-3001-0001-0001-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lakemont Elementary — 4",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "4",
+              "@csCnt": 11,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Lakemont",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-3001-0001-0001-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lakemont Elementary — 5",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "5",
+              "@csCnt": 9,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Lakemont",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-4001-0001-0001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pleasants Lane Elementary — K",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "K",
+              "@csCnt": 21,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Pleasants Lane",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-4001-0001-0001-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pleasants Lane Elementary — 1",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "1",
+              "@csCnt": 24,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Pleasants Lane",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-4001-0001-0001-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pleasants Lane Elementary — 2",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "2",
+              "@csCnt": 22,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-approved"
+              },
+              "@csBy": "Principal — Pleasants Lane",
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-push"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-4001-0001-0001-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pleasants Lane Elementary — 3",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "3",
+              "@csCnt": 20,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-pending"
+              },
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-wait"
+              },
+              "@csFlg": "11 students grades 3-5 — no reading specialist assigned yet"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-4001-0001-0001-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pleasants Lane Elementary — 4",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "4",
+              "@csCnt": 17,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-flagged"
+              },
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-wait"
+              },
+              "@csFlg": "Specialist coverage gap — grades 3-5 unassigned"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-4001-0001-0001-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pleasants Lane Elementary — 5",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "5",
+              "@csCnt": 14,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-flagged"
+              },
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-wait"
+              },
+              "@csFlg": "Specialist coverage gap — grades 3-5 unassigned"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-5001-0001-0001-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Vernon Johns Middle School — 6",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "6",
+              "@csCnt": 28,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-pending"
+              },
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-wait"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-5001-0001-0001-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Vernon Johns Middle School — 7",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "7",
+              "@csCnt": 22,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-pending"
+              },
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-wait"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "c1000001-5001-0001-0001-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Vernon Johns Middle School — 8",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@csGrB": "8",
+              "@csCnt": 17,
+              "@csSta": {
+                "type": "Select",
+                "optionId": "cs-pending"
+              },
+              "@csCyc": {
+                "type": "Select",
+                "optionId": "cyc-sep"
+              },
+              "@csPsh": {
+                "type": "Select",
+                "optionId": "ps-wait"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "@csGrB": {
+        "displayName": "Grade Band",
+        "type": "string"
+      },
+      "@csCnt": {
+        "displayName": "Student Count",
+        "type": "number",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@csSta": {
+        "displayName": "Status",
+        "type": "Select",
+        "options": {
+          "cs-pending": {
+            "id": "cs-pending",
+            "name": "Pending",
+            "rank": "0",
+            "color": "#E07B39"
+          },
+          "cs-approved": {
+            "id": "cs-approved",
+            "name": "Approved",
+            "rank": "1",
+            "color": "#1ABCB0"
+          },
+          "cs-flagged": {
+            "id": "cs-flagged",
+            "name": "Flagged",
+            "rank": "2",
+            "color": "#D94F4F"
+          }
+        }
+      },
+      "@csBy": {
+        "displayName": "Confirmed By",
+        "type": "string"
+      },
+      "@csDt": {
+        "type": "DateTime",
+        "title": "Confirmed Date"
+      },
+      "@csFlg": {
+        "displayName": "Flag Note",
+        "type": "string"
+      },
+      "@csCyc": {
+        "displayName": "Cycle",
+        "type": "Select",
+        "options": {
+          "cyc-sep": {
+            "id": "cyc-sep",
+            "name": "Sep-2026",
+            "rank": "0",
+            "color": "#3B82F6"
+          },
+          "cyc-jan": {
+            "id": "cyc-jan",
+            "name": "Jan-2027",
+            "rank": "1",
+            "color": "#8B5CF6"
+          },
+          "cyc-may": {
+            "id": "cyc-may",
+            "name": "May-2027",
+            "rank": "2",
+            "color": "#10B981"
+          }
+        }
+      },
+      "@csPsh": {
+        "displayName": "Push Status",
+        "type": "Select",
+        "options": {
+          "ps-wait": {
+            "id": "ps-wait",
+            "name": "Waiting",
+            "rank": "0",
+            "color": "#64707D"
+          },
+          "ps-push": {
+            "id": "ps-push",
+            "name": "Pushed",
+            "rank": "1",
+            "color": "#1ABCB0"
+          },
+          "ps-err": {
+            "id": "ps-err",
+            "name": "Error",
+            "rank": "2",
+            "color": "#D94F4F"
+          }
+        }
+      }
+    },
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@csGrB": {
+            "id": "/attributes/@csGrB",
+            "fieldPath": "/attributes/@csGrB",
+            "rank": "z"
+          },
+          "/attributes/@csCnt": {
+            "id": "/attributes/@csCnt",
+            "fieldPath": "/attributes/@csCnt",
+            "rank": "zV"
+          },
+          "/attributes/@csSta": {
+            "id": "/attributes/@csSta",
+            "fieldPath": "/attributes/@csSta",
+            "rank": "zk"
+          },
+          "/attributes/@csBy": {
+            "id": "/attributes/@csBy",
+            "fieldPath": "/attributes/@csBy",
+            "rank": "zs"
+          },
+          "/attributes/@csDt": {
+            "id": "/attributes/@csDt",
+            "fieldPath": "/attributes/@csDt",
+            "rank": "zw"
+          },
+          "/attributes/@csFlg": {
+            "id": "/attributes/@csFlg",
+            "fieldPath": "/attributes/@csFlg",
+            "rank": "zy"
+          },
+          "/attributes/@csCyc": {
+            "id": "/attributes/@csCyc",
+            "fieldPath": "/attributes/@csCyc",
+            "rank": "zz"
+          },
+          "/attributes/@csPsh": {
+            "id": "/attributes/@csPsh",
+            "fieldPath": "/attributes/@csPsh",
+            "rank": "zzV"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@csGrB": {
+            "id": "/attributes/@csGrB",
+            "fieldPath": "/attributes/@csGrB",
+            "rank": "z"
+          },
+          "/attributes/@csCnt": {
+            "id": "/attributes/@csCnt",
+            "fieldPath": "/attributes/@csCnt",
+            "rank": "zV"
+          },
+          "/attributes/@csSta": {
+            "id": "/attributes/@csSta",
+            "fieldPath": "/attributes/@csSta",
+            "rank": "zk"
+          },
+          "/attributes/@csBy": {
+            "id": "/attributes/@csBy",
+            "fieldPath": "/attributes/@csBy",
+            "rank": "zs"
+          },
+          "/attributes/@csDt": {
+            "id": "/attributes/@csDt",
+            "fieldPath": "/attributes/@csDt",
+            "rank": "zw"
+          },
+          "/attributes/@csFlg": {
+            "id": "/attributes/@csFlg",
+            "fieldPath": "/attributes/@csFlg",
+            "rank": "zy"
+          },
+          "/attributes/@csCyc": {
+            "id": "/attributes/@csCyc",
+            "fieldPath": "/attributes/@csCyc",
+            "rank": "zz"
+          },
+          "/attributes/@csPsh": {
+            "id": "/attributes/@csPsh",
+            "fieldPath": "/attributes/@csPsh",
+            "rank": "zzV"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@csGrB": {
+            "id": "/attributes/@csGrB",
+            "fieldPath": "/attributes/@csGrB",
+            "rank": "z"
+          },
+          "/attributes/@csCnt": {
+            "id": "/attributes/@csCnt",
+            "fieldPath": "/attributes/@csCnt",
+            "rank": "zV"
+          },
+          "/attributes/@csSta": {
+            "id": "/attributes/@csSta",
+            "fieldPath": "/attributes/@csSta",
+            "rank": "zk"
+          },
+          "/attributes/@csBy": {
+            "id": "/attributes/@csBy",
+            "fieldPath": "/attributes/@csBy",
+            "rank": "zs"
+          },
+          "/attributes/@csDt": {
+            "id": "/attributes/@csDt",
+            "fieldPath": "/attributes/@csDt",
+            "rank": "zw"
+          },
+          "/attributes/@csFlg": {
+            "id": "/attributes/@csFlg",
+            "fieldPath": "/attributes/@csFlg",
+            "rank": "zy"
+          },
+          "/attributes/@csCyc": {
+            "id": "/attributes/@csCyc",
+            "fieldPath": "/attributes/@csCyc",
+            "rank": "zz"
+          },
+          "/attributes/@csPsh": {
+            "id": "/attributes/@csPsh",
+            "fieldPath": "/attributes/@csPsh",
+            "rank": "zzV"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@csGrB": {
+            "id": "/attributes/@csGrB",
+            "fieldPath": "/attributes/@csGrB",
+            "rank": "z"
+          },
+          "/attributes/@csCnt": {
+            "id": "/attributes/@csCnt",
+            "fieldPath": "/attributes/@csCnt",
+            "rank": "zV"
+          },
+          "/attributes/@csSta": {
+            "id": "/attributes/@csSta",
+            "fieldPath": "/attributes/@csSta",
+            "rank": "zk"
+          },
+          "/attributes/@csBy": {
+            "id": "/attributes/@csBy",
+            "fieldPath": "/attributes/@csBy",
+            "rank": "zs"
+          },
+          "/attributes/@csDt": {
+            "id": "/attributes/@csDt",
+            "fieldPath": "/attributes/@csDt",
+            "rank": "zw"
+          },
+          "/attributes/@csFlg": {
+            "id": "/attributes/@csFlg",
+            "fieldPath": "/attributes/@csFlg",
+            "rank": "zy"
+          },
+          "/attributes/@csCyc": {
+            "id": "/attributes/@csCyc",
+            "fieldPath": "/attributes/@csCyc",
+            "rank": "zz"
+          },
+          "/attributes/@csPsh": {
+            "id": "/attributes/@csPsh",
+            "fieldPath": "/attributes/@csPsh",
+            "rank": "zzV"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@csGrB": {
+            "id": "/attributes/@csGrB",
+            "fieldPath": "/attributes/@csGrB",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@csCnt": {
+            "id": "/attributes/@csCnt",
+            "fieldPath": "/attributes/@csCnt",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@csSta": {
+            "id": "/attributes/@csSta",
+            "fieldPath": "/attributes/@csSta",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@csBy": {
+            "id": "/attributes/@csBy",
+            "fieldPath": "/attributes/@csBy",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@csDt": {
+            "id": "/attributes/@csDt",
+            "fieldPath": "/attributes/@csDt",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@csFlg": {
+            "id": "/attributes/@csFlg",
+            "fieldPath": "/attributes/@csFlg",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@csCyc": {
+            "id": "/attributes/@csCyc",
+            "fieldPath": "/attributes/@csCyc",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@csPsh": {
+            "id": "/attributes/@csPsh",
+            "fieldPath": "/attributes/@csPsh",
+            "rank": "zzV",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@csGrB": {
+            "id": "/attributes/@csGrB",
+            "fieldPath": "/attributes/@csGrB",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@csCnt": {
+            "id": "/attributes/@csCnt",
+            "fieldPath": "/attributes/@csCnt",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@csSta": {
+            "id": "/attributes/@csSta",
+            "fieldPath": "/attributes/@csSta",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@csBy": {
+            "id": "/attributes/@csBy",
+            "fieldPath": "/attributes/@csBy",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@csDt": {
+            "id": "/attributes/@csDt",
+            "fieldPath": "/attributes/@csDt",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@csFlg": {
+            "id": "/attributes/@csFlg",
+            "fieldPath": "/attributes/@csFlg",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@csCyc": {
+            "id": "/attributes/@csCyc",
+            "fieldPath": "/attributes/@csCyc",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@csPsh": {
+            "id": "/attributes/@csPsh",
+            "fieldPath": "/attributes/@csPsh",
+            "rank": "zzV",
+            "hidden": false
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "💫"
+    }
+  }
+}

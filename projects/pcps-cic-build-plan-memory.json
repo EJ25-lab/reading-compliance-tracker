@@ -1,0 +1,801 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a0000001-0001-0001-0001-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "PCPS CIC Build Plan — Memory"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "a0000001-0001-0001-0001-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Build Plan: PCPS K-8 Reading Plan Compliance Tracker",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000011",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Space ID: 6lyf4pdzqg6ds9zy",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "7 folders: District Admin, District Leadership, Cool Spring ES, Walnut Hill ES, Lakemont ES, Pleasants Lane ES, Vernon Johns MS",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000013",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "7",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "c",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "a"
+                    },
+                    {
+                      "insert": "seload columns: St",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ud"
+                    },
+                    {
+                      "insert": "en",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "t "
+                    },
+                    {
+                      "insert": "ID, Grad",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": ",",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " Plan Created"
+                    },
+                    {
+                      "insert": " (Yes / Not Yet Assigned)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": ", "
+                    },
+                    {
+                      "insert": "Reading ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "Specialist "
+                    },
+                    {
+                      "insert": "Ass",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "i"
+                    },
+                    {
+                      "insert": "gn",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ed "
+                    },
+                    {
+                      "insert": "(Nam",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": " / No",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "t"
+                    },
+                    {
+                      "insert": " Ye",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "t"
+                    },
+                    {
+                      "insert": " Assign",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "e"
+                    },
+                    {
+                      "insert": "d),",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": " "
+                    },
+                    {
+                      "insert": "Par",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "en"
+                    },
+                    {
+                      "insert": "t Pa",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "r"
+                    },
+                    {
+                      "insert": "ticip",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "at"
+                    },
+                    {
+                      "insert": "ion Offer",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "ed"
+                    },
+                    {
+                      "insert": " (Yes / Pending)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": ", Parent "
+                    },
+                    {
+                      "insert": "Participation Status (Accepted / Declined / Pending ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "Response"
+                    },
+                    {
+                      "insert": ")",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": ", "
+                    },
+                    {
+                      "insert": "Parent ",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "Refusal Documented"
+                    },
+                    {
+                      "insert": " (Yes / N/A / Required — Not Yet Filed)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000014",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Schools: Cool Spring (K-5, 529 stu), Walnut Hill (K-5, 539 stu), Lakemont (K-5, 404 stu), Pleasants Lane (K-5, 515 stu), Vernon Johns MS (6-8, 901 stu)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000015",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "3 Cycles: Sep-2026, Jan-2027, May-2027",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a0000001-0001-0001-0001-000000000020",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Progress Tracker",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h2",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000099",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Audit snapshot: all 15 named projects exist; caseload fields align to 5-column spec; no automations exist; folder grouping is naming-based, not true folders.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000021",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "District Admin — Cycle Board (board view, 3 cycles x 5 steps)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000022",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "District Admin — Confirmation Status (table, all schools x grade bands)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000023",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "District Admin — Error Log (list, plain English)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000024",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "District Leadership — Approval Panel (board)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000025",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "District Leadership — Compliance Summary (table)",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000026",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "5 School folders — Grade Band Confirmation (board) x5",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000027",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "5 School folders — Reading Lead Caseload (table, 5 VLA fields) x5",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000028",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Created 15 live projects: 3 District Admin, 2 District Leadership, and 10 School projects (5 confirmation boards + 5 caseload tables).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000029",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Folder behavior implemented via strict project naming prefixes since folder creation is not exposed in current project creation controls.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000030",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "First app render shipped: App.tsx now loads compliance + confirmation API data and shows role-based action launchpad.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000031",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Audit run complete: structure/project count matches, caseload schema has naming/options gaps vs spec, grade-band grouping is per-grade not grouped bands, no automations yet.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000032",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Applied caseload schema update to all 5 schools: F1-F5 renamed to Plan Created, Reading Specialist Assigned, Parent Participation Offered, Parent Participation Status, Parent Refusal Documented with exact requested values; Student ID and Grade unchanged.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000033",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Restructured all 5 Grade Band Confirmation projects: elementary now has Band 1 (K–2), Band 2 (Grade 3), Band 3 (Grades 4–8) rows with Confirmation Status options Confirmed/Pending/Needs Review; Vernon Johns now only has Band 3 (Grades 6–8).",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000034",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ran final audit: caseload schemas match requested labels/options across five schools and rows are Student ID-only; grade-band projects match requested structure with Vernon Johns constrained to Grades 6–8 under Band 3; automations directory is empty; project group metadata not directly exposed in VFS for strict private-group validation.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000035",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Folder creation/move request attempted, but current project manager supports only createProject/editProject payloads; project grouping/folder operations are not exposed in available tools.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a0000001-0001-0001-0001-000000000036",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Applied workspace-wide palette normalization to status/select fields across all 15 operational projects; set layer tags (district/school/system) and flat cover style. Exact native card/table typography, spacing, hover, and border rendering in Taskade UI remains platform-controlled and cannot be forced to the provided hex/spec values.",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "🏷️"
+    }
+  }
+}

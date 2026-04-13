@@ -1,0 +1,1196 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "eb100001-0001-0001-0001-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "Vernon Johns Middle School — Reading Lead Caseload"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "eb100001-0001-0001-0001-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STU-7101",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@rlStu": "STU-7101",
+              "@rlGra": {
+                "type": "Select",
+                "optionId": "g6"
+              },
+              "@rlF1": {
+                "type": "Select",
+                "optionId": "f1c"
+              },
+              "@rlF2": {
+                "type": "Select",
+                "optionId": "f2p"
+              },
+              "@rlF3": {
+                "type": "Select",
+                "optionId": "f3p"
+              },
+              "@rlF4": {
+                "type": "Select",
+                "optionId": "f4p"
+              },
+              "@rlF5": {
+                "type": "Select",
+                "optionId": "f5na"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eb100001-0001-0001-0001-000000000011",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STU-7102",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@rlStu": "STU-7102",
+              "@rlGra": {
+                "type": "Select",
+                "optionId": "g6"
+              },
+              "@rlF1": {
+                "type": "Select",
+                "optionId": "f1c"
+              },
+              "@rlF2": {
+                "type": "Select",
+                "optionId": "f2p"
+              },
+              "@rlF3": {
+                "type": "Select",
+                "optionId": "f3p"
+              },
+              "@rlF4": {
+                "type": "Select",
+                "optionId": "f4p"
+              },
+              "@rlF5": {
+                "type": "Select",
+                "optionId": "f5na"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eb100001-0001-0001-0001-000000000012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STU-7103",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@rlStu": "STU-7103",
+              "@rlGra": {
+                "type": "Select",
+                "optionId": "g7"
+              },
+              "@rlF1": {
+                "type": "Select",
+                "optionId": "f1c"
+              },
+              "@rlF2": {
+                "type": "Select",
+                "optionId": "f2c"
+              },
+              "@rlF3": {
+                "type": "Select",
+                "optionId": "f3g"
+              },
+              "@rlF4": {
+                "type": "Select",
+                "optionId": "f4a"
+              },
+              "@rlF5": {
+                "type": "Select",
+                "optionId": "f5na"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eb100001-0001-0001-0001-000000000013",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STU-7104",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@rlStu": "STU-7104",
+              "@rlGra": {
+                "type": "Select",
+                "optionId": "g7"
+              },
+              "@rlF1": {
+                "type": "Select",
+                "optionId": "f1p"
+              },
+              "@rlF2": {
+                "type": "Select",
+                "optionId": "f2p"
+              },
+              "@rlF3": {
+                "type": "Select",
+                "optionId": "f3p"
+              },
+              "@rlF4": {
+                "type": "Select",
+                "optionId": "f4p"
+              },
+              "@rlF5": {
+                "type": "Select",
+                "optionId": "f5na"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eb100001-0001-0001-0001-000000000014",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STU-7105",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@rlStu": "STU-7105",
+              "@rlGra": {
+                "type": "Select",
+                "optionId": "g8"
+              },
+              "@rlF1": {
+                "type": "Select",
+                "optionId": "f1p"
+              },
+              "@rlF2": {
+                "type": "Select",
+                "optionId": "f2p"
+              },
+              "@rlF3": {
+                "type": "Select",
+                "optionId": "f3p"
+              },
+              "@rlF4": {
+                "type": "Select",
+                "optionId": "f4p"
+              },
+              "@rlF5": {
+                "type": "Select",
+                "optionId": "f5na"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "eb100001-0001-0001-0001-000000000015",
+            "text": {
+              "ops": [
+                {
+                  "insert": "STU-7106",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@rlStu": "STU-7106",
+              "@rlGra": {
+                "type": "Select",
+                "optionId": "g6"
+              },
+              "@rlF1": {
+                "type": "Select",
+                "optionId": "f1c"
+              },
+              "@rlF2": {
+                "type": "Select",
+                "optionId": "f2c"
+              },
+              "@rlF3": {
+                "type": "Select",
+                "optionId": "f3g"
+              },
+              "@rlF4": {
+                "type": "Select",
+                "optionId": "f4d"
+              },
+              "@rlF5": {
+                "type": "Select",
+                "optionId": "f5rq"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "@rlStu": {
+        "displayName": "Student ID",
+        "type": "string"
+      },
+      "@rlGra": {
+        "displayName": "Grade",
+        "type": "Select",
+        "options": {
+          "g6": {
+            "id": "g6",
+            "name": "6",
+            "rank": "0",
+            "color": "#1D4ED8"
+          },
+          "g7": {
+            "id": "g7",
+            "name": "7",
+            "rank": "1",
+            "color": "#4338CA"
+          },
+          "g8": {
+            "id": "g8",
+            "name": "8",
+            "rank": "2",
+            "color": "#6D28D9"
+          }
+        }
+      },
+      "@rlF1": {
+        "displayName": "Plan Created",
+        "type": "Select",
+        "options": {
+          "f1c": {
+            "id": "f1c",
+            "name": "Yes",
+            "rank": "0",
+            "color": "#1ABCB0"
+          },
+          "f1p": {
+            "id": "f1p",
+            "name": "Not Yet Assigned",
+            "rank": "1",
+            "color": "#E07B39"
+          }
+        }
+      },
+      "@rlF2": {
+        "displayName": "Reading Specialist Assigned",
+        "type": "Select",
+        "options": {
+          "f2c": {
+            "id": "f2c",
+            "name": "Name",
+            "rank": "0",
+            "color": "#1ABCB0"
+          },
+          "f2p": {
+            "id": "f2p",
+            "name": "Not Yet Assigned",
+            "rank": "1",
+            "color": "#E07B39"
+          }
+        }
+      },
+      "@rlF3": {
+        "displayName": "Parent Participation Offered",
+        "type": "Select",
+        "options": {
+          "f3g": {
+            "id": "f3g",
+            "name": "Yes",
+            "rank": "0",
+            "color": "#1ABCB0"
+          },
+          "f3p": {
+            "id": "f3p",
+            "name": "Pending",
+            "rank": "1",
+            "color": "#E07B39"
+          }
+        }
+      },
+      "@rlF4": {
+        "displayName": "Parent Participation Status",
+        "type": "Select",
+        "options": {
+          "f4a": {
+            "id": "f4a",
+            "name": "Accepted",
+            "rank": "0",
+            "color": "#1ABCB0"
+          },
+          "f4d": {
+            "id": "f4d",
+            "name": "Declined",
+            "rank": "1",
+            "color": "#D94F4F"
+          },
+          "f4p": {
+            "id": "f4p",
+            "name": "Pending Response",
+            "rank": "2",
+            "color": "#E07B39"
+          }
+        }
+      },
+      "@rlF5": {
+        "displayName": "Parent Refusal Documented",
+        "type": "Select",
+        "options": {
+          "f5of": {
+            "id": "f5of",
+            "name": "Yes",
+            "rank": "0",
+            "color": "#1ABCB0"
+          },
+          "f5na": {
+            "id": "f5na",
+            "name": "N/A",
+            "rank": "1",
+            "color": "#64707D"
+          },
+          "f5rq": {
+            "id": "f5rq",
+            "name": "Required — Not Yet Filed",
+            "rank": "2",
+            "color": "#D94F4F"
+          }
+        }
+      }
+    },
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@rlStu": {
+            "id": "/attributes/@rlStu",
+            "fieldPath": "/attributes/@rlStu",
+            "rank": "z"
+          },
+          "/attributes/@rlGra": {
+            "id": "/attributes/@rlGra",
+            "fieldPath": "/attributes/@rlGra",
+            "rank": "zV"
+          },
+          "/attributes/@rlF1": {
+            "id": "/attributes/@rlF1",
+            "fieldPath": "/attributes/@rlF1",
+            "rank": "zk"
+          },
+          "/attributes/@rlF2": {
+            "id": "/attributes/@rlF2",
+            "fieldPath": "/attributes/@rlF2",
+            "rank": "zs"
+          },
+          "/attributes/@rlF3": {
+            "id": "/attributes/@rlF3",
+            "fieldPath": "/attributes/@rlF3",
+            "rank": "zw"
+          },
+          "/attributes/@rlF4": {
+            "id": "/attributes/@rlF4",
+            "fieldPath": "/attributes/@rlF4",
+            "rank": "zy"
+          },
+          "/attributes/@rlF5": {
+            "id": "/attributes/@rlF5",
+            "fieldPath": "/attributes/@rlF5",
+            "rank": "zz"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@rlStu": {
+            "id": "/attributes/@rlStu",
+            "fieldPath": "/attributes/@rlStu",
+            "rank": "z"
+          },
+          "/attributes/@rlGra": {
+            "id": "/attributes/@rlGra",
+            "fieldPath": "/attributes/@rlGra",
+            "rank": "zV"
+          },
+          "/attributes/@rlF1": {
+            "id": "/attributes/@rlF1",
+            "fieldPath": "/attributes/@rlF1",
+            "rank": "zk"
+          },
+          "/attributes/@rlF2": {
+            "id": "/attributes/@rlF2",
+            "fieldPath": "/attributes/@rlF2",
+            "rank": "zs"
+          },
+          "/attributes/@rlF3": {
+            "id": "/attributes/@rlF3",
+            "fieldPath": "/attributes/@rlF3",
+            "rank": "zw"
+          },
+          "/attributes/@rlF4": {
+            "id": "/attributes/@rlF4",
+            "fieldPath": "/attributes/@rlF4",
+            "rank": "zy"
+          },
+          "/attributes/@rlF5": {
+            "id": "/attributes/@rlF5",
+            "fieldPath": "/attributes/@rlF5",
+            "rank": "zz"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@rlStu": {
+            "id": "/attributes/@rlStu",
+            "fieldPath": "/attributes/@rlStu",
+            "rank": "z"
+          },
+          "/attributes/@rlGra": {
+            "id": "/attributes/@rlGra",
+            "fieldPath": "/attributes/@rlGra",
+            "rank": "zV"
+          },
+          "/attributes/@rlF1": {
+            "id": "/attributes/@rlF1",
+            "fieldPath": "/attributes/@rlF1",
+            "rank": "zk"
+          },
+          "/attributes/@rlF2": {
+            "id": "/attributes/@rlF2",
+            "fieldPath": "/attributes/@rlF2",
+            "rank": "zs"
+          },
+          "/attributes/@rlF3": {
+            "id": "/attributes/@rlF3",
+            "fieldPath": "/attributes/@rlF3",
+            "rank": "zw"
+          },
+          "/attributes/@rlF4": {
+            "id": "/attributes/@rlF4",
+            "fieldPath": "/attributes/@rlF4",
+            "rank": "zy"
+          },
+          "/attributes/@rlF5": {
+            "id": "/attributes/@rlF5",
+            "fieldPath": "/attributes/@rlF5",
+            "rank": "zz"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@rlStu": {
+            "id": "/attributes/@rlStu",
+            "fieldPath": "/attributes/@rlStu",
+            "rank": "z"
+          },
+          "/attributes/@rlGra": {
+            "id": "/attributes/@rlGra",
+            "fieldPath": "/attributes/@rlGra",
+            "rank": "zV"
+          },
+          "/attributes/@rlF1": {
+            "id": "/attributes/@rlF1",
+            "fieldPath": "/attributes/@rlF1",
+            "rank": "zk"
+          },
+          "/attributes/@rlF2": {
+            "id": "/attributes/@rlF2",
+            "fieldPath": "/attributes/@rlF2",
+            "rank": "zs"
+          },
+          "/attributes/@rlF3": {
+            "id": "/attributes/@rlF3",
+            "fieldPath": "/attributes/@rlF3",
+            "rank": "zw"
+          },
+          "/attributes/@rlF4": {
+            "id": "/attributes/@rlF4",
+            "fieldPath": "/attributes/@rlF4",
+            "rank": "zy"
+          },
+          "/attributes/@rlF5": {
+            "id": "/attributes/@rlF5",
+            "fieldPath": "/attributes/@rlF5",
+            "rank": "zz"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@rlStu": {
+            "id": "/attributes/@rlStu",
+            "fieldPath": "/attributes/@rlStu",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@rlGra": {
+            "id": "/attributes/@rlGra",
+            "fieldPath": "/attributes/@rlGra",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@rlF1": {
+            "id": "/attributes/@rlF1",
+            "fieldPath": "/attributes/@rlF1",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@rlF2": {
+            "id": "/attributes/@rlF2",
+            "fieldPath": "/attributes/@rlF2",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@rlF3": {
+            "id": "/attributes/@rlF3",
+            "fieldPath": "/attributes/@rlF3",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@rlF4": {
+            "id": "/attributes/@rlF4",
+            "fieldPath": "/attributes/@rlF4",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@rlF5": {
+            "id": "/attributes/@rlF5",
+            "fieldPath": "/attributes/@rlF5",
+            "rank": "zz",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@rlStu": {
+            "id": "/attributes/@rlStu",
+            "fieldPath": "/attributes/@rlStu",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@rlGra": {
+            "id": "/attributes/@rlGra",
+            "fieldPath": "/attributes/@rlGra",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@rlF1": {
+            "id": "/attributes/@rlF1",
+            "fieldPath": "/attributes/@rlF1",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@rlF2": {
+            "id": "/attributes/@rlF2",
+            "fieldPath": "/attributes/@rlF2",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@rlF3": {
+            "id": "/attributes/@rlF3",
+            "fieldPath": "/attributes/@rlF3",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@rlF4": {
+            "id": "/attributes/@rlF4",
+            "fieldPath": "/attributes/@rlF4",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@rlF5": {
+            "id": "/attributes/@rlF5",
+            "fieldPath": "/attributes/@rlF5",
+            "rank": "zz",
+            "hidden": false
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📗"
+    }
+  }
+}

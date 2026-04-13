@@ -1,0 +1,1165 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "b1000001-0001-0001-0001-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "District Admin — Cycle Board"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 1 — Sep 2026: Run assessment query",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-query"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Pull all K–8 students meeting VLA thresholds from VALLSS beginning-of-year screening"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000011",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 1 — Sep 2026: Validate output",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-valid"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Remove duplicates, transferred-out students, flag anomalies"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 1 — Sep 2026: Load counts into principal boards",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-load"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Grade-band counts appear in each principal's board view"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000013",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 1 — Sep 2026: Director of C&I notifies principals",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-confirm"
+              },
+              "@cyOwn": "Director of C&I",
+              "@cyNot": "Principals review and confirm grade bands via board view"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000014",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 1 — Sep 2026: Push confirmed schools",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-push"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Run push script per school as each turns fully green"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000020",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 2 — Jan 2027: Run assessment query",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-query"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Pull net-new students only — not already in system from Cycle 1"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000021",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 2 — Jan 2027: Validate output",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-valid"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Cross-check against existing school sheets"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000022",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 2 — Jan 2027: Load net-new counts",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-load"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Net-new grade-band counts loaded into principal board views"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000023",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 2 — Jan 2027: Principal confirmation",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-confirm"
+              },
+              "@cyOwn": "Director of C&I",
+              "@cyNot": "Principals confirm net-new additions per grade band"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000024",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 2 — Jan 2027: Push confirmed schools",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-push"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Push net-new students per school on confirmation"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000030",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 3 — May 2027: Run assessment query",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-query"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Pull students newly identified from spring SOL results"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000031",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 3 — May 2027: Validate output",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-valid"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Flag students for next year's cycle vs. current-year action"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000032",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 3 — May 2027: Load counts",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-load"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Load counts into principal board views for end-of-year review"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000033",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 3 — May 2027: Director of C&I determines scope",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-confirm"
+              },
+              "@cyOwn": "Director of C&I",
+              "@cyNot": "End-of-year vs. next-year action — Director of C&I decides scope"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1000001-0001-0001-0001-000000000034",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Cycle 3 — May 2027: Push on Director's direction",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@cyStg": {
+                "type": "Select",
+                "optionId": "stg-push"
+              },
+              "@cyOwn": "District Technology Lead",
+              "@cyNot": "Next-year list archived separately per Director of C&I direction"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "@cyStg": {
+        "displayName": "Stage",
+        "type": "Select",
+        "options": {
+          "stg-query": {
+            "id": "stg-query",
+            "name": "1 — Run Query",
+            "rank": "0",
+            "color": "#C9A84C"
+          },
+          "stg-valid": {
+            "id": "stg-valid",
+            "name": "2 — Validate Output",
+            "rank": "1",
+            "color": "#1ABCB0"
+          },
+          "stg-load": {
+            "id": "stg-load",
+            "name": "3 — Load to Board",
+            "rank": "2",
+            "color": "#E07B39"
+          },
+          "stg-confirm": {
+            "id": "stg-confirm",
+            "name": "4 — Await Confirmation",
+            "rank": "3",
+            "color": "#D94F4F"
+          },
+          "stg-push": {
+            "id": "stg-push",
+            "name": "5 — Push to Schools",
+            "rank": "4",
+            "color": "#2EB87A"
+          }
+        }
+      },
+      "@cyOwn": {
+        "displayName": "Owner",
+        "type": "string"
+      },
+      "@cyNot": {
+        "displayName": "Notes",
+        "type": "string"
+      }
+    },
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@cyStg": {
+            "id": "/attributes/@cyStg",
+            "fieldPath": "/attributes/@cyStg",
+            "rank": "z"
+          },
+          "/attributes/@cyOwn": {
+            "id": "/attributes/@cyOwn",
+            "fieldPath": "/attributes/@cyOwn",
+            "rank": "zV"
+          },
+          "/attributes/@cyNot": {
+            "id": "/attributes/@cyNot",
+            "fieldPath": "/attributes/@cyNot",
+            "rank": "zk"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@cyStg": {
+            "id": "/attributes/@cyStg",
+            "fieldPath": "/attributes/@cyStg",
+            "rank": "z"
+          },
+          "/attributes/@cyOwn": {
+            "id": "/attributes/@cyOwn",
+            "fieldPath": "/attributes/@cyOwn",
+            "rank": "zV"
+          },
+          "/attributes/@cyNot": {
+            "id": "/attributes/@cyNot",
+            "fieldPath": "/attributes/@cyNot",
+            "rank": "zk"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@cyStg": {
+            "id": "/attributes/@cyStg",
+            "fieldPath": "/attributes/@cyStg",
+            "rank": "z"
+          },
+          "/attributes/@cyOwn": {
+            "id": "/attributes/@cyOwn",
+            "fieldPath": "/attributes/@cyOwn",
+            "rank": "zV"
+          },
+          "/attributes/@cyNot": {
+            "id": "/attributes/@cyNot",
+            "fieldPath": "/attributes/@cyNot",
+            "rank": "zk"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@cyStg": {
+            "id": "/attributes/@cyStg",
+            "fieldPath": "/attributes/@cyStg",
+            "rank": "z"
+          },
+          "/attributes/@cyOwn": {
+            "id": "/attributes/@cyOwn",
+            "fieldPath": "/attributes/@cyOwn",
+            "rank": "zV"
+          },
+          "/attributes/@cyNot": {
+            "id": "/attributes/@cyNot",
+            "fieldPath": "/attributes/@cyNot",
+            "rank": "zk"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@cyStg": {
+            "id": "/attributes/@cyStg",
+            "fieldPath": "/attributes/@cyStg",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@cyOwn": {
+            "id": "/attributes/@cyOwn",
+            "fieldPath": "/attributes/@cyOwn",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@cyNot": {
+            "id": "/attributes/@cyNot",
+            "fieldPath": "/attributes/@cyNot",
+            "rank": "zk",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@cyStg": {
+            "id": "/attributes/@cyStg",
+            "fieldPath": "/attributes/@cyStg",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@cyOwn": {
+            "id": "/attributes/@cyOwn",
+            "fieldPath": "/attributes/@cyOwn",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@cyNot": {
+            "id": "/attributes/@cyNot",
+            "fieldPath": "/attributes/@cyNot",
+            "rank": "zk",
+            "hidden": false
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "board",
+    "avatar": {
+      "type": "emoji",
+      "value": "📃"
+    }
+  }
+}
